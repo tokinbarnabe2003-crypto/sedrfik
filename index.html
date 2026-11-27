@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#241c17">
+  <meta name="description" content="Fonnou, une cuisine béninoise généreuse et faite avec le cœur. Découvrez la carte et préparez votre commande en ligne.">
+  <title>Fonnou — Le goût vrai, la générosité en plus</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%23c75c3b'/%3E%3Ctext x='50' y='69' font-size='62' text-anchor='middle' fill='%23fff5e9' font-family='Georgia'%3EF%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#accueil" aria-label="Fonnou, accueil">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none"><path d="M20 3.5 23.2 15l11.3-4.5-7.4 9.8 10.4 6.1-12-.3L20 37l-5.5-10.9-12 .3 10.4-6.1-7.4-9.8L16.8 15 20 3.5Z" fill="currentColor"/><circle cx="20" cy="20" r="4.1" fill="#241c17"/></svg>
+        </span>
+        <span class="brand-text"><strong>FONNOU</strong><small>CUISINE DU BÉNIN</small></span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Navigation principale">
+        <a href="#menu">La carte</a>
+        <a href="#maison">Notre maison</a>
+        <a href="#contact">Commander</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="cart-trigger" type="button" data-open-cart aria-label="Ouvrir le panier, 0 article">
+          <svg viewBox="0 0 24 24" aria-hidden="true" fill="none"><path d="M3 4h2l2.2 11.1a2 2 0 0 0 2 1.6h8.7a2 2 0 0 0 1.9-1.4L21 8H6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9.5" cy="20" r="1.3" fill="currentColor"/><circle cx="18" cy="20" r="1.3" fill="currentColor"/></svg>
+          <span class="cart-count" id="cart-count">0</span>
+        </button>
+        <a class="button button-nav" href="#menu">Commander <span aria-hidden="true">↗</span></a>
+        <button class="mobile-menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav">
+          <span>Menu</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Navigation mobile" hidden>
+      <a href="#menu">La carte <span aria-hidden="true">↗</span></a>
+      <a href="#maison">Notre maison <span aria-hidden="true">↗</span></a>
+      <a href="#contact">Commander <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main id="contenu">
+    <section class="hero" id="accueil" aria-labelledby="hero-title">
+      <div class="hero-background" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow eyebrow-light"><span class="eyebrow-star" aria-hidden="true">✳</span> Saveurs du Bénin, esprit Fonnou</p>
+          <h1 id="hero-title">Le goût vrai.<br><em>La générosité</em><br>en plus.</h1>
+          <p class="hero-intro">Une cuisine béninoise généreuse, des recettes qui ont du caractère et le plaisir de partager — tout simplement.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#menu">Découvrir la carte <span aria-hidden="true">↗</span></a>
+            <a class="text-link text-link-light" href="#maison">L’esprit Fonnou <span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="hero-points" aria-label="Les engagements Fonnou">
+            <span><i aria-hidden="true">✦</i> Recettes d’ici</span>
+            <span><i aria-hidden="true">✦</i> Cuisiné avec soin</span>
+            <span><i aria-hidden="true">✦</i> À partager</span>
+          </div>
+        </div>
+        <div class="hero-stamp" aria-hidden="true">
+          <span class="stamp-top">BON • CHAUD • GÉNÉREUX</span>
+          <span class="stamp-center">F</span>
+          <span class="stamp-bottom">FAIT AVEC LE CŒUR</span>
+        </div>
+        <div class="hero-caption" aria-hidden="true"><span></span> Une table, mille saveurs.</div>
+      </div>
+    </section>
+
+    <section class="promise-strip" aria-label="L'expérience Fonnou">
+      <div class="container promise-inner">
+        <div class="promise-item"><span class="promise-icon" aria-hidden="true">✳</span><div><strong>Les saveurs d’ici</strong><small>Une cuisine inspirée du Bénin</small></div></div>
+        <span class="promise-divider" aria-hidden="true"></span>
+        <div class="promise-item"><span class="promise-icon" aria-hidden="true">⌂</span><div><strong>La chaleur maison</strong><small>Des assiettes préparées avec soin</small></div></div>
+        <span class="promise-divider" aria-hidden="true"></span>
+        <div class="promise-item"><span class="promise-icon" aria-hidden="true">♡</span><div><strong>Le plaisir de partager</strong><small>À savourer ensemble, ou pas !</small></div></div>
+      </div>
+    </section>
+
+    <section class="section menu-section" id="menu" aria-labelledby="menu-title">
+      <div class="container">
+        <div class="section-heading menu-heading">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-star" aria-hidden="true">✳</span> La carte</p>
+            <h2 id="menu-title">À table, <em>Fonnou.</em></h2>
+            <p class="section-lead">Les incontournables de la maison, préparés pour vous donner envie de revenir.</p>
+          </div>
+          <p class="menu-heading-note"><span class="note-line"></span> Choisissez vos envies,<br>on s’occupe du reste.</p>
+        </div>
+
+        <div class="menu-toolbar">
+          <div class="filter-list" role="group" aria-label="Filtrer les plats">
+            <button class="filter-button is-active" type="button" data-filter="tout" aria-pressed="true">Tout voir</button>
+            <button class="filter-button" type="button" data-filter="plats" aria-pressed="false">Plats</button>
+            <button class="filter-button" type="button" data-filter="accompagnements" aria-pressed="false">À partager</button>
+            <button class="filter-button" type="button" data-filter="boissons" aria-pressed="false">Boissons</button>
+          </div>
+          <span class="currency-note">Prix en FCFA</span>
+        </div>
+
+        <div class="menu-grid" id="menu-grid" aria-live="polite"></div>
+        <noscript><p class="noscript-note">Activez JavaScript pour afficher la carte et préparer une commande.</p></noscript>
+        <p class="menu-footnote"><span aria-hidden="true">✦</span> Une question sur un plat ? Ajoutez une note au moment de votre commande.</p>
+      </div>
+    </section>
+
+    <section class="section about-section" id="maison" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div class="about-visual">
+          <div class="about-image-wrap">
+            <img src="images/poisson.jpg" alt="Poisson braisé servi avec des plantains et une sauce pimentée" loading="lazy">
+          </div>
+          <div class="about-seal" aria-hidden="true"><span>LE GOÛT</span><strong>F</strong><span>DU PARTAGE</span></div>
+          <div class="about-photo-caption"><span class="caption-dot"></span> Des recettes qui nous ressemblent</div>
+        </div>
+        <div class="about-copy">
+          <p class="eyebrow"><span class="eyebrow-star" aria-hidden="true">✳</span> L’esprit Fonnou</p>
+          <h2 id="about-title">La chaleur du Bénin,<br><em>dans chaque assiette.</em></h2>
+          <p class="about-lead">Chez Fonnou, on aime les grandes tablées, les parfums qui ouvrent l’appétit et les plats qu’on a hâte de faire goûter.</p>
+          <p>Notre cuisine célèbre les saveurs béninoises avec générosité : des ingrédients familiers, des assaisonnements pleins de caractère et une vraie envie de bien vous recevoir.</p>
+          <a class="text-link text-link-dark" href="#menu">Trouver votre prochain favori <span aria-hidden="true">↗</span></a>
+          <div class="signature"><span class="signature-rule"></span><span>Fonnou, tout simplement.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="order-steps" aria-labelledby="steps-title">
+      <div class="container steps-container">
+        <div class="steps-intro">
+          <p class="eyebrow eyebrow-light"><span class="eyebrow-star" aria-hidden="true">✳</span> C’est simple</p>
+          <h2 id="steps-title">Votre envie.<br><em>Notre cuisine.</em></h2>
+          <p>Quelques clics suffisent pour préparer votre commande.</p>
+          <a class="button button-outline-light" href="#menu">Je découvre la carte <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="steps-list">
+          <article class="step-card"><span class="step-number">01</span><div><h3>Choisissez</h3><p>Parcourez la carte et ajoutez vos envies au panier.</p></div><span class="step-arrow" aria-hidden="true">↗</span></article>
+          <article class="step-card"><span class="step-number">02</span><div><h3>Personnalisez</h3><p>Précisez votre nom, votre numéro et vos petites notes.</p></div><span class="step-arrow" aria-hidden="true">↗</span></article>
+          <article class="step-card"><span class="step-number">03</span><div><h3>Confirmez</h3><p>Envoyez le récapitulatif au restaurant pour confirmer.</p></div><span class="step-arrow" aria-hidden="true">↗</span></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="final-cta" id="contact" aria-labelledby="cta-title">
+      <div class="container final-cta-inner">
+        <div class="cta-ornament" aria-hidden="true">✳</div>
+        <p class="eyebrow"><span class="eyebrow-star" aria-hidden="true">✳</span> À bientôt à table</p>
+        <h2 id="cta-title">On vous garde<br><em>une belle assiette ?</em></h2>
+        <p>Faites votre choix parmi les recettes Fonnou et préparez votre commande en quelques instants.</p>
+        <a class="button button-primary" href="#menu">Voir la carte <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <a class="brand footer-brand" href="#accueil" aria-label="Fonnou, retour en haut">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40" fill="none"><path d="M20 3.5 23.2 15l11.3-4.5-7.4 9.8 10.4 6.1-12-.3L20 37l-5.5-10.9-12 .3 10.4-6.1-7.4-9.8L16.8 15 20 3.5Z" fill="currentColor"/><circle cx="20" cy="20" r="4.1" fill="#241c17"/></svg></span>
+        <span class="brand-text"><strong>FONNOU</strong><small>CUISINE DU BÉNIN</small></span>
+      </a>
+      <p class="footer-tagline">Le goût vrai. La générosité en plus.</p>
+      <nav class="footer-links" aria-label="Navigation de pied de page"><a href="#menu">La carte</a><a href="#maison">Notre maison</a><a href="#contact">Commander</a></nav>
+    </div>
+    <div class="container footer-bottom"><span>© <span id="current-year"></span> Fonnou. Tous droits réservés.</span><a href="#accueil">Retour en haut ↑</a></div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <button class="drawer-backdrop" id="drawer-backdrop" type="button" aria-label="Fermer le panier" hidden></button>
+  <aside class="cart-drawer" id="cart-drawer" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="cart-title" inert>
+    <div class="drawer-header">
+      <div><p class="eyebrow">Votre sélection</p><h2 id="cart-title">Le panier <span class="cart-title-count" id="drawer-count">(0)</span></h2></div>
+      <button class="close-button" id="close-cart" type="button" aria-label="Fermer le panier"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+    </div>
+    <div class="cart-items" id="cart-items"></div>
+    <div class="cart-footer">
+      <div class="cart-subtotal"><span>Sous-total</span><strong id="cart-total">0 FCFA</strong></div>
+      <p class="cart-disclaimer">Les modalités de retrait ou de livraison sont à confirmer avec le restaurant.</p>
+      <button class="button button-primary button-wide" id="checkout-button" type="button" disabled>Continuer la commande <span aria-hidden="true">→</span></button>
+      <button class="clear-cart" id="clear-cart" type="button" hidden>Vider le panier</button>
+    </div>
+  </aside>
+
+  <dialog class="checkout-dialog" id="checkout-dialog" aria-labelledby="checkout-title">
+    <form class="checkout-form" id="checkout-form">
+      <div class="checkout-header">
+        <div><p class="eyebrow">Encore une petite étape</p><h2 id="checkout-title">Votre commande</h2></div>
+        <button class="close-button" id="close-checkout" type="button" aria-label="Fermer la fenêtre"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+      </div>
+      <div class="checkout-summary" id="checkout-summary"></div>
+      <div class="checkout-fields">
+        <label class="field-label" for="customer-name">Votre nom <span>*</span><input id="customer-name" name="name" type="text" autocomplete="name" placeholder="Ex. Aïcha" required></label>
+        <label class="field-label" for="customer-phone">Votre numéro de téléphone <span>*</span><input id="customer-phone" name="phone" type="tel" autocomplete="tel" placeholder="Ex. +229 01 00 00 00 00" required></label>
+        <label class="field-label field-full" for="order-method">Comment souhaitez-vous recevoir votre commande ? <span>*</span>
+          <select id="order-method" name="method" required><option value="À emporter">À emporter</option><option value="Livraison">Livraison (à confirmer)</option></select>
+        </label>
+        <label class="field-label field-full" for="delivery-address" id="address-field" hidden>Adresse de livraison <span>*</span><input id="delivery-address" name="address" type="text" autocomplete="street-address" placeholder="Quartier, rue, repère"></label>
+        <label class="field-label field-full" for="order-note">Une précision pour la cuisine ? <span class="optional-label">Facultatif</span><textarea id="order-note" name="note" rows="3" placeholder="Ex. Piment à part, s’il vous plaît…"></textarea></label>
+      </div>
+      <button class="button button-primary button-wide checkout-submit" id="submit-order" type="submit">Préparer ma commande <span aria-hidden="true">→</span></button>
+      <p class="checkout-privacy">Vos informations servent uniquement à traiter cette commande.</p>
+      <div class="checkout-feedback" id="checkout-feedback" hidden>
+        <p class="feedback-title" id="feedback-title"></p>
+        <p id="feedback-copy"></p>
+        <textarea id="order-message" aria-label="Récapitulatif de la commande" readonly rows="7"></textarea>
+        <div class="feedback-actions">
+          <button class="button button-secondary" id="copy-order" type="button">Copier le récapitulatif</button>
+          <a class="button button-primary" id="whatsapp-link" href="#" target="_blank" rel="noopener noreferrer" hidden>Ouvrir WhatsApp <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </form>
+  </dialog>
+</body>
+</html>
